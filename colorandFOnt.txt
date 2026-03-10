@@ -1,0 +1,18 @@
+LIGHT MODE
+
+$lime-cream: rgba(217, 237, 146, 1);
+$light-green: rgba(181, 228, 140, 1);
+$light-green-2: rgba(153, 217, 140, 1);
+$emerald: rgba(118, 200, 147, 1);
+$ocean-mist: rgba(82, 182, 154, 1);
+$tropical-teal: rgba(52, 160, 164, 1);
+$bondi-blue: rgba(22, 138, 173, 1);
+$cerulean: rgba(26, 117, 159, 1);
+$baltic-blue: rgba(30, 96, 145, 1);
+$yale-blue: rgba(24, 78, 119, 1);
+
+FONT 
+
+Heading - Bebas Neue
+Sub heading - Bpmf Huninn
+Text - Lexend (or Poppins) 

@@ -1,0 +1,22 @@
+STYLING AND UI/X
+1. NavBar on shrinking , add a hamburger list icon
+2. Add transition while shrinking
+3. Adjust height of the side panels
+
+
+JS OR LOGIC
+1. ID will be date + task of the day (1,2,3...)
+2. Add color for the category
+3. Delete option and edit/manage category 
+
+
+API
+1.
+
+
+BACKEND
+1.
+
+
+DATABASE
+1.
