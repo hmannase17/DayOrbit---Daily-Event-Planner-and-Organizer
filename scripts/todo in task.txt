@@ -1,3 +1,0 @@
-pass function in constructor and depending on it call the method
-add an array or someething to keep track of the next timing and all or find something else
-assign colors to priority

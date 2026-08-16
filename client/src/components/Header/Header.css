@@ -1,0 +1,177 @@
+* {
+  box-sizing: border-box;
+}
+
+.header {
+  margin: var(--spacec-1);
+  min-height: var(--navbar-height);
+
+  display: grid;
+  grid-template-columns: auto auto minmax(0, 1fr) auto auto;
+
+  align-items: center;
+  gap: clamp(0.5rem, 1.5vw, 1.5rem);  
+  padding: 0 clamp(0.75rem, 2vw, 2rem);
+  background-color: var(--color-background);
+}
+
+.header-brand {
+  display: flex;
+  align-items: center;
+  gap: clamp(0.35rem, 0.75vw, 0.75rem);
+  white-space: nowrap;
+}
+
+.logo {
+  height: clamp(1.75rem, 3vw, 2.5rem);
+}
+
+.header-brand h1 {
+  font-family: var(--font-family-heading);
+  font-size: clamp(1rem, 2vw, 1.5rem);
+}
+
+.header-date {
+  white-space: nowrap;
+  font-size: clamp(0.7rem, 1.2vw, 1rem);
+  font-weight: var(--font-weight-bold);
+}
+
+.quote {
+  min-width: 0;
+  text-align: center;
+
+  overflow-wrap: break-word;
+  word-break: normal;
+
+  font-family: var(--font-family-quote);
+  color: var(color-text-secondary);
+  font-size: clamp(0.7rem, 1.2vw, 1rem);
+  font-weight: var(--font-weight-bold);
+}
+
+.quote-text {
+  display: block;
+}
+
+.quote-author {
+  display: block;
+  margin-top: 0.15rem;
+
+  font-size: clamp(0.6rem, 1vw, 0.75rem);
+  font-weight: var(--font-weight-normal);
+  color: var(--color-text-muted);
+}
+
+.theme-button {
+  white-space: nowrap;
+  font-size: clamp(0.7rem, 1.2vw, 1rem);
+  padding: clamp(0.25rem, 0.5vw, 0.5rem)
+           clamp(0.4rem, 0.8vw, 0.75rem);
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+
+  gap: clamp(0.35rem, 0.75vw, 0.75rem);
+  white-space: nowrap;
+  font-size: clamp(0.7rem, 1.2vw, 1rem);
+}
+
+.profile-name{
+  font-family: var(--font-family-heading);
+  line-height: var(--line-height-relaxed);
+  font-size: var(--font-size-lg);
+}
+
+.welcome{
+  font-family: var(--font-family);
+  line-height: 1rem;
+  font-size: clamp(0.7rem, 1.2vw, 1rem) ;
+}
+
+.profile-photo {
+  margin: var(--space-1);
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  
+  object-fit: cover;
+  display: block;
+}
+
+@media (max-width: 700px) {
+  .header {
+    grid-template-columns: auto auto 1fr auto auto;
+
+    grid-template-areas:
+      "brand date . theme profile"
+      "quote quote quote quote quote";
+
+    min-height: auto;
+    row-gap: 0.1rem;
+    padding: 0.6rem 1rem;
+  }
+
+  .header-brand {
+    grid-area: brand;
+  }
+
+  .header-date {
+    grid-area: date;
+  }
+
+  .quote {
+    grid-area: quote;
+    padding: 0.4rem 0;
+    max-width: 100%;
+  }
+
+  .theme-button {
+    grid-area: theme;
+  }
+
+  .profile {
+    grid-area: profile;
+  }
+}
+
+@media (max-width: 480px) {
+  .header {
+    grid-template-columns: auto 1fr auto auto;
+
+    grid-template-areas:
+      "brand date theme profile"
+      "quote quote quote quote";
+
+    gap: 0.2rem;
+    padding: 0.5rem 0.75rem;
+  }
+
+  .header-brand h1 {
+    font-size: 1.1rem;
+  }
+
+  .header-date {
+    text-align: center;
+    font-size: 0.8rem;
+  }
+
+  .quote {
+    font-size: 0.7rem;
+  }
+
+  .theme-button {
+    justify-self: center;
+  }
+
+  .profile {
+    padding-left: 0.3rem;
+    font-size: 0.7rem;
+  }
+
+  .profile-name {
+    display: none;
+  }
+}

@@ -1,0 +1,321 @@
+.tasks {
+  background-color: var(--color-surface);
+  color: var(--color-text);
+
+  padding: var(--space-4);
+
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+
+  box-shadow: var(--shadow-sm);
+
+  transition: var(--transition-normal);
+}
+
+.form {
+  display: flex;
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+}
+
+.form input[type="text"] {
+  flex: 1;
+}
+
+.taskcards-div {
+  background-color: var(--color-surface-alt);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.tasks-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: var(--space-3) var(--space-4);
+
+  background-color: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.categories {
+  display: flex;
+  gap: var(--space-2);
+}
+
+.categories span {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-secondary);
+
+  padding: var(--space-1) var(--space-3);
+  border-radius: var(--radius-full);
+
+  cursor: pointer;
+  transition: var(--transition-fast);
+}
+
+.categories span:hover {
+  background-color: var(--color-primary-light);
+  color: var(--color-primary);
+}
+
+.view {
+  display: flex;
+  gap: var(--space-2);
+}
+
+.view span {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
+
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-sm);
+
+  cursor: pointer;
+  transition: var(--transition-fast);
+}
+
+.view span:hover {
+  background-color: var(--color-primary-light);
+  color: var(--color-primary);
+}
+
+
+.taskscards {
+  display: flex;
+  flex-direction: column;
+}
+
+.tasks-slide-wrapper {
+  border-bottom: 1px solid var(--color-border);
+}
+
+.tasks-slide-wrapper:last-child {
+  border-bottom: none;
+}
+
+.tasks-slide {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+
+  padding: var(--space-3) var(--space-4);
+
+  transition: var(--transition-fast);
+}
+
+.tasks-slide:hover {
+  background-color: var(--color-primary-light);
+}
+
+.tasks-slide input[type="checkbox"] {
+  flex-shrink: 0;
+}
+
+.tasks-slide p {
+  flex: 1;
+  margin: 0;
+
+  color: var(--color-text);
+  font-weight: var(--font-weight-medium);
+
+  cursor: pointer;
+}
+
+.tasks-slide > span:nth-of-type(1) {
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
+  text-transform: capitalize;
+
+  padding: var(--space-1) var(--space-3);
+  border-radius: var(--radius-full);
+
+  color: var(--priority-medium);
+  background-color: rgba(217, 119, 6, 0.1);
+}
+
+.tasks-slide > span:nth-of-type(2) {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
+  white-space: nowrap;
+}
+
+.tasks-slide button {
+  flex-shrink: 0;
+
+  font-size: var(--font-size-xs);
+  padding: var(--space-1) var(--space-3);
+
+  background-color: var(--color-surface);
+  color: var(--color-text-secondary);
+  border: 1px solid var(--color-border);
+}
+
+.tasks-slide button:hover {
+  background-color: var(--color-primary-light);
+  color: var(--color-primary);
+  border-color: var(--color-primary);
+}
+
+
+.tasks-description-div {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+
+  padding: 0 var(--space-4) var(--space-4);
+  background-color: var(--color-background);
+  padding: var(--space-4);
+}
+
+.tasks-description-div p {
+  margin: .1rem;
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+}
+
+.tasks-description-div p span {
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text);
+}
+
+.tasks-description-div button {
+  align-self: flex-start;
+  margin-top: var(--space-1);
+
+  background-color: var(--color-primary);
+  color: var(--color-surface);
+}
+
+.tasks-description-div button:hover {
+  background-color: var(--color-primary-hover);
+}
+
+/* AddTaskForm */
+
+.addTaskForm {
+  width: 100%;
+  box-sizing: border-box;
+
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+
+  margin-top: var(--space-4);
+  padding: var(--space-6);
+}
+
+.addTaskForm-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: var(--space-3);
+  margin-bottom: var(--space-2);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.addTaskForm-header h3 {
+  font-family: var(--font-family-heading);
+  font-size: var(--font-size-xl);
+  color: var(--color-text);
+}
+
+.addTaskForm-close {
+  width: 32px;
+  height: 32px;
+  padding: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: var(--radius-full);
+  background: var(--color-surface-alt);
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-md);
+}
+
+.addTaskForm-close:hover {
+  background: var(--color-primary-light);
+  color: var(--color-primary);
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin-bottom: var(--space-4);
+}
+
+.form-field label {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text);
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+  width: 100%;
+  box-sizing: border-box;
+  font-family: var(--font-family);
+}
+
+.form-field textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.input-error {
+  border-color: var(--color-danger) !important;
+}
+
+.input-error:focus {
+  box-shadow: 0 0 0 3px rgba(229, 72, 77, 0.15) !important;
+}
+
+.field-error {
+  font-size: var(--font-size-xs);
+  color: var(--color-danger);
+}
+
+.form-row {
+  display: flex;
+  gap: var(--space-4);
+  margin-bottom: var(--space-4);
+}
+
+.form-row .form-field {
+  margin-bottom: 0;
+  flex: 1;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--space-3);
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--color-border);
+}
+
+.form-actions button {
+  min-width: 100px;
+  padding: var(--space-3) var(--space-5);
+}
+
+.addTaskForm-submit {
+  background: var(--color-primary);
+  color: var(--color-surface);
+}
+
+.addTaskForm-submit:hover {
+  background: var(--color-primary-hover);
+}
